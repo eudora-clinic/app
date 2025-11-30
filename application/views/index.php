@@ -762,7 +762,7 @@ $level = $this->session->userdata('level');
 							<!-- Menu 3 tanpa Dropdown -->
 							<li class="nav-item">
 								<a style="font-weight: bold;" class="nav-link"
-									href="<?= base_url('createTransaction') ?>">DATA ENTRY</a>
+									href="<?= base_url('createTransaction') ?>">DATA</a>
 							</li>
 
 							<!-- Menu 3 tanpa Dropdown -->
